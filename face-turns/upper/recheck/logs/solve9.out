@@ -1,0 +1,15 @@
+cosets 241200, batches 3769, doing 0..3769
+words within 9 turns: 3601078656; positions within 8: 316724310; 30 s
+self test ok, random words of 9 to 15 turns: 9:280 10:54 11:40 12:15 13:10 14:1
+known positions needing 16: 65 classes, none solved within 15 unless said above
+listed 15-turn word: length 14, best after up to 2 hub turns 99 (99 = over 13, so the pass could not reach it)
+list 10384954, classes under symmetry and inverse 5045707
+blocks already done 0
+cosets 241200, batches 3769, doing 0..3769
+words within 9 turns: 3601078656; positions within 8: 316724310; 32 s
+self test ok, random words of 9 to 15 turns: 9:280 10:54 11:40 12:15 13:10 14:1
+known positions needing 16: 65 classes, none solved within 15 unless said above
+listed 15-turn word: length 14, best after up to 2 hub turns 99 (99 = over 13, so the pass could not reach it)
+list 10384954, classes under symmetry and inverse 5045707
+blocks already done 1538
+ALL BLOCKS DONE, 5045707 classes, 4960 s, false alarms 3725447988

@@ -1,0 +1,8 @@
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 1182720  0s
+B list 1227825 suffixes 43520 48  0s
+classes 754512, running 0..754512
+chunks already done 0 of 11790
+Gcycles b 2.3 a 538.4 narrow 75.3 join 0.6
+CHUNKS LEFT 0
+done 754512 in 184.9s: a 2751185136 (survive 422) b 5350336 n13 0 ncs 0 SOL 0

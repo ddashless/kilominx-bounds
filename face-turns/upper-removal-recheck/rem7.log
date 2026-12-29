@@ -1,0 +1,18 @@
+elements of length 16: 288, quotients 82601
+not safe at 6: 49217593 classes, turns up 1812895365
+part 0: words 113310070, classes 69818540, with several words 37190487, safe 6901553 (9.88%) gen 1 total 14 s
+part 1: words 113305074, classes 69812016, with several words 37192661, safe 6907007 (9.89%) gen 2 total 15 s
+part 2: words 113290184, classes 69807597, with several words 37186191, safe 6903084 (9.89%) gen 2 total 16 s
+part 3: words 113279160, classes 69802427, with several words 37176896, safe 6900729 (9.89%) gen 1 total 16 s
+part 4: words 113317202, classes 69822129, with several words 37195782, safe 6907725 (9.89%) gen 1 total 17 s
+part 5: words 113299549, classes 69811139, with several words 37197173, safe 6896709 (9.88%) gen 1 total 15 s
+part 6: words 113292847, classes 69809531, with several words 37185166, safe 6901607 (9.89%) gen 1 total 16 s
+part 7: words 113303393, classes 69813752, with several words 37190806, safe 6904195 (9.89%) gen 1 total 17 s
+part 8: words 113318558, classes 69826783, with several words 37195041, safe 6904145 (9.89%) gen 1 total 14 s
+part 9: words 113287306, classes 69804348, with several words 37186786, safe 6901699 (9.89%) gen 2 total 15 s
+part 10: words 113290652, classes 69805435, with several words 37189480, safe 6899482 (9.88%) gen 1 total 14 s
+part 11: words 113324499, classes 69817384, with several words 37200992, safe 6907078 (9.89%) gen 1 total 14 s
+part 12: words 113324177, classes 69827126, with several words 37198272, safe 6904077 (9.89%) gen 1 total 18 s
+part 13: words 113302146, classes 69804455, with several words 37193451, safe 6905953 (9.89%) gen 1 total 15 s
+part 14: words 113348230, classes 69835181, with several words 37212326, safe 6906761 (9.89%) gen 1 total 15 s
+part 15: words 113302318, classes 69816986, with several words 37192855, safe 6901572 (9.89%) gen 1 total 15 s

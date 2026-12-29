@@ -1,0 +1,71 @@
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 0 batches, 0 bytes kept
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 94 batches, 201450544 bytes kept
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 1016 batches, 2183587848 bytes kept
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 1798 batches, 3917807512 bytes kept
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 2200 batches, 4818383616 bytes kept
+cosets 241200, batches 3769, doing 0..3769
+words of length 1: 8
+words of length 2: 80
+words of length 3: 896
+words of length 4: 9728
+words of length 5: 106496
+words of length 6: 1163264
+words of length 7: 12713984
+words of length 8: 138936320
+already done: 3517 batches, 7658929768 bytes kept
+wall 1383 s, leftovers 70572928
+ >0: 710376791040
+ >1: 710376791040
+ >2: 710376791037
+ >3: 710376790994
+ >4: 710376790575
+ >5: 710376786346
+ >12: 654402218175
+ >13: 361613958877
+ >14: 34302707950
+ >15: 70572928

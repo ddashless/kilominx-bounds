@@ -1,0 +1,7 @@
+planted 18-turn tests: plant.py 0 9 9 SEED, then CLASS=<midpoint class> mitm 0 5 4 5 4 0 (seed 106 with SWAP=1). Rerun Sat Dec 26 22:24:17 UTC 2026; the first runs were not logged.
+seed 101 class 8759431: done 1 in 0.5s: a 4010679 (survive 422399) b 10486367 n13 213 ncs 13 SOL 1
+seed 102 class 5856190: done 1 in 0.1s: a 647384 (survive 99111) b 1520053 n13 10 ncs 2 SOL 1
+seed 103 class 2140086: done 1 in 4.5s: a 3436767 (survive 384534) b 83574015 n13 113 ncs 6 SOL 1
+seed 104 class 509902: done 1 in 0.9s: a 29127071 (survive 3565571) b 9981354 n13 156 ncs 7 SOL 1
+seed 105 class 1603018: done 1 in 0.4s: a 1198689 (survive 95741) b 7330041 n13 10 ncs 2 SOL 1
+seed 106 class 4356079 SWAP: done 1 in 535.9s: a 2083141 (survive 198834) b 2599748490 n13 13676 ncs 1175 SOL 1

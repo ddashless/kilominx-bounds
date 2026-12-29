@@ -1,0 +1,5 @@
+batches 3769 of 3769, cosets covered with symmetry 962280 of 962280, list 1027939149, log says 1027939149
+self test: 10000000 words of 13 turns + 2 hub turns, 0 listed (must be 0); 5000000 free words of 15 turns, 1 listed (allowed, written to .odd); 5000000 uniform positions, 478 listed, 479.3 expected
+over 16 after one more turn: 1382 (of those, inverse also listed: 139)
+over 15: settled by inverse 1017554195, inverse not computed yet 0, still open 10384954
+COMPLETE

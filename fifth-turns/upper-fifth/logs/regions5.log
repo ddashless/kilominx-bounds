@@ -1,0 +1,11 @@
+partitions 39519, 17.93 GB per level
+positions beyond the bitmap: 26367506 (weighted 26367506)
+regions tested 2, new corners 2, positions still beyond it everywhere: 50080054
+regions tested 3, new corners 0, positions still beyond it everywhere: 297405
+regions tested 4, new corners 2, positions still beyond it everywhere: 589650
+regions tested 5, new corners 0, positions still beyond it everywhere: 5026
+regions tested 6, new corners 2, positions still beyond it everywhere: 6749
+regions tested 7, new corners 0, positions still beyond it everywhere: 46
+regions tested 8, new corners 1, positions still beyond it everywhere: 2
+regions tested 9, new corners 0, positions still beyond it everywhere: 0
+DONE

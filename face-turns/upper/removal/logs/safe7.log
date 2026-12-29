@@ -1,0 +1,9 @@
+B elements 288
+quotients 82601
+level 1: orbits 8 cosets 32 safe 0 (0.000%) candidates 32 live sets 2 t=0
+level 2: orbits 210 cosets 816 safe 0 (0.000%) candidates 268 live sets 2 t=0
+level 3: orbits 4938 cosets 19752 safe 316 (1.600%) candidates 7124 live sets 2 t=0
+level 4: orbits 114642 cosets 458311 safe 21435 (4.677%) candidates 173531 live sets 2 t=0
+level 5: orbits 2557881 cosets 10230995 safe 881487 (8.616%) candidates 4097651 live sets 18 t=1
+level 6: orbits 54470558 cosets 217876880 safe 30272238 (13.894%) candidates 92203392 live sets 74 t=27
+level 7: orbits 1046014285 cosets 4184031287 safe 918452688 (21.951%) candidates 1947454714 live sets 152 t=1344

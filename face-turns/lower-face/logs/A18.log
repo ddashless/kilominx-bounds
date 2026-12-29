@@ -1,0 +1,33 @@
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  3s
+B list 874187825 suffixes 1182720 43520  43s
+classes 754512, running 0..754512
+chunks already done 152 of 11790
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  3s
+B list 874187825 suffixes 1182720 43520  52s
+classes 754512, running 0..754512
+chunks already done 3705 of 11790
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  2s
+B list 874187825 suffixes 1182720 43520  49s
+classes 754512, running 0..754512
+chunks already done 6830 of 11790
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  3s
+B list 874187825 suffixes 1182720 43520  55s
+classes 754512, running 0..754512
+chunks already done 8547 of 11790
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  2s
+B list 874187825 suffixes 1182720 43520  55s
+classes 754512, running 0..754512
+chunks already done 10895 of 11790
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+A list 31641600  5s
+B list 32869425 suffixes 1182720 1182720  8s
+classes 754512, running 0..754512
+chunks already done 11429 of 11790
+Gcycles b 3243.0 a 1881.9 narrow 917.3 join 54.1
+CHUNKS LEFT 3
+done 22864 in 1476.2s: a 43835560679 (survive 2641634278) b 50740106360 n13 19419 ncs 1279 SOL 0

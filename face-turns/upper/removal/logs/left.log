@@ -1,0 +1,13 @@
+partitions 39519, 17.93 GB per level
+B elements 288
+quotients 82601
+level 1: orbits 8 cosets 32 safe 0 (0.000%) candidates 32 live sets 2 t=0
+level 2: orbits 210 cosets 816 safe 0 (0.000%) candidates 268 live sets 2 t=0
+level 3: orbits 4938 cosets 19752 safe 316 (1.600%) candidates 7124 live sets 2 t=0
+level 4: orbits 114642 cosets 458311 safe 21435 (4.677%) candidates 173531 live sets 2 t=0
+level 5: orbits 2557881 cosets 10230995 safe 881487 (8.616%) candidates 4097651 live sets 18 t=1
+level 6: orbits 54470558 cosets 217876880 safe 30272238 (13.894%) candidates 92203392 live sets 72 t=28
+5107980 cosets in 2001 s, 394 lookups each, no parent (level 11) 0
+routes used: 1:1127743 2:758172 3:665961 4:516487 5:505575 6:187620 7:259642 8:135252 9:155984 10:264794 11:166975 12:38346 13:61229 14:37241 15:51524 16:45999 17:8957 18:41227 19:4113 20:22903 21:3380 22:9577 23:11959 24:2797 25:9449 26:2255 27:1120 28:7421 29:774 30:867 31:519 32:63 33:1542 34:129 35:92 36:199 37:35 38:16 39:9 40:6 41:7 42:3 43:3 44:2 45:2 46:3 47:1 48:1 49:2 50:1 51:1 53:1
+live remainders left: 0:347334 1:124 2:59 288:4760463
+weighted: level 11 0, still live 19042544

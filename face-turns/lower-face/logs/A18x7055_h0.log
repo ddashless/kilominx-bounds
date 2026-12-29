@@ -1,0 +1,10 @@
+g: 58 37 36 56 21 6 9 32 16 39 11 17 48 18 45 15 46 5 29 26  |H used|=10
+SWAPPED: A from g, B from solved
+A list 31641600  9s
+B list 32869425 suffixes 1182720 1182720  14s
+classes 754512, running 0..1
+chunks already done 0 of 1
+slice 0 of 4
+Gcycles b 0.1 a 2573.9 narrow 0.4 join 57.5
+CHUNKS LEFT 0
+done 1 in 1253.3s: a 36928970513 (survive 6757730) b 54182 n13 2696 ncs 139 SOL 0

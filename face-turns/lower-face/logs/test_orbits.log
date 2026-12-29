@@ -1,0 +1,21 @@
+orbit tests: CLASS=<class> mitm 0 5 4 5 4 2 gA.txt, for every class of one orbit (from orb.cpp). Rerun Sat Dec 26 22:35:11 UTC 2026
+orbit of 4026611 class 4026611 done 1 in 0.1s: a 964350 (survive 153589) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 12623652 done 1 in 0.2s: a 964350 (survive 153149) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 10208130 done 1 in 0.2s: a 964350 (survive 79371) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 10608742 done 1 in 0.1s: a 964350 (survive 150022) b 1511386 n13 0 ncs 0 SOL 0
+orbit of 4026611 class 7134207 done 1 in 0.1s: a 964350 (survive 150930) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 12890104 done 1 in 0.1s: a 964350 (survive 149911) b 1511386 n13 0 ncs 0 SOL 0
+orbit of 4026611 class 7187480 done 1 in 0.1s: a 964350 (survive 151561) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 11335147 done 1 in 0.1s: a 964350 (survive 80721) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 11035646 done 1 in 0.1s: a 964350 (survive 152452) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 4026611 class 7790078 done 1 in 0.1s: a 964350 (survive 152735) b 1511386 n13 1 ncs 0 SOL 0
+orbit of 9254718 class 9254718 done 1 in 0.8s: a 7100621 (survive 883196) b 20005307 n13 15 ncs 0 SOL 0
+orbit of 9254718 class 9970391 done 1 in 0.8s: a 7100621 (survive 892438) b 20005307 n13 53 ncs 5 SOL 0
+orbit of 9254718 class 6796862 done 1 in 1.2s: a 7100621 (survive 450047) b 20005307 n13 30 ncs 1 SOL 0
+orbit of 9254718 class 6555860 done 1 in 1.5s: a 7100621 (survive 889314) b 20005307 n13 29 ncs 0 SOL 0
+orbit of 9254718 class 672647 done 1 in 0.8s: a 7100621 (survive 869072) b 20005307 n13 29 ncs 4 SOL 0
+orbit of 9254718 class 8370067 done 1 in 0.8s: a 7100621 (survive 890084) b 20005307 n13 29 ncs 0 SOL 0
+orbit of 9254718 class 683242 done 1 in 0.8s: a 7100621 (survive 869022) b 20005307 n13 29 ncs 2 SOL 0
+orbit of 9254718 class 9993096 done 1 in 0.8s: a 7100621 (survive 894512) b 20005307 n13 53 ncs 2 SOL 0
+orbit of 9254718 class 8754171 done 1 in 0.9s: a 7100621 (survive 870545) b 20005307 n13 30 ncs 1 SOL 0
+orbit of 9254718 class 7578242 done 1 in 0.8s: a 7100621 (survive 882203) b 20005307 n13 15 ncs 0 SOL 0

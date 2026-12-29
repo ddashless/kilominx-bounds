@@ -1,0 +1,24 @@
+chunks 22, 27.5 GB per level
+chunk 0 classes 45160718 cosets 180639056 t=3
+chunk 1 classes 231700977 cosets 926803908 t=5
+chunk 2 classes 31041422 cosets 124148766 t=7
+chunk 3 classes 77993802 cosets 311970538 t=14
+chunk 4 classes 31889434 cosets 127557736 t=18
+chunk 5 classes 112402000 cosets 449608000 t=21
+chunk 6 classes 78611331 cosets 314441332 t=27
+chunk 7 classes 132044057 cosets 528176228 t=31
+chunk 8 classes 25258 cosets 100501 t=32
+chunk 9 classes 40966424 cosets 163862680 t=36
+chunk 10 classes 121459593 cosets 485838372 t=40
+chunk 11 classes 59469674 cosets 237878696 t=43
+chunk 12 classes 73229196 cosets 292891494 t=50
+chunk 13 classes 110333769 cosets 441335076 t=53
+chunk 14 classes 65582212 cosets 262306022 t=59
+chunk 15 classes 48485123 cosets 193936886 t=64
+chunk 16 classes 79440266 cosets 317734734 t=71
+chunk 17 classes 110746951 cosets 442987804 t=73
+chunk 18 classes 70836851 cosets 283322506 t=78
+chunk 19 classes 42848349 cosets 171368913 t=88
+chunk 20 classes 61533703 cosets 246114080 t=94
+chunk 21 classes 37048794 cosets 148174600 t=102
+ALL outside T10: classes 1662849904, cosets 6651197928, entries 2575374516

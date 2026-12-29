@@ -1,0 +1,10 @@
+batch 0 classes 180000000 cosets 719996184 safe 173818934 open 6070896 level11 110170 (cosets 440652) routes 372428738 noroute 0 direct 186 t9 32 t8 66 walk 701 s OK
+batch 1 classes 180000000 cosets 719981022 safe 173399251 open 6468584 level11 132165 (cosets 528334) routes 373061880 noroute 0 direct 152 t9 33 t8 67 walk 762 s OK
+batch 2 classes 180000000 cosets 719997068 safe 174326444 open 5591777 level11 81779 (cosets 327068) routes 372136419 noroute 0 direct 153 t9 32 t8 74 walk 1023 s OK
+batch 3 classes 180000000 cosets 719996326 safe 173731668 open 6160002 level11 108330 (cosets 433226) routes 372935591 noroute 0 direct 154 t9 32 t8 74 walk 1042 s OK
+batch 4 classes 180000000 cosets 719996453 safe 173955625 open 5948317 level11 96058 (cosets 384188) routes 372682063 noroute 0 direct 161 t9 42 t8 83 walk 1140 s OK
+batch 5 classes 180000000 cosets 719974710 safe 173835679 open 6055868 level11 108453 (cosets 433018) routes 372889980 noroute 0 direct 162 t9 33 t8 83 walk 1083 s OK
+batch 6 classes 180000000 cosets 719973980 safe 173855542 open 6040636 level11 103822 (cosets 414516) routes 372883515 noroute 0 direct 170 t9 35 t8 85 walk 1147 s OK
+batch 7 classes 180000000 cosets 719973258 safe 173479030 open 6390235 level11 130735 (cosets 522116) routes 373232660 noroute 0 direct 158 t9 42 t8 87 walk 1194 s OK
+batch 8 classes 180000000 cosets 719936063 safe 173439943 open 6426998 level11 133059 (cosets 530419) routes 373175691 noroute 0 direct 176 t9 33 t8 80 walk 1234 s OK
+batch 9 classes 42849904 cosets 171372864 safe 41332394 open 1488214 level11 29296 (cosets 116604) routes 88800397 noroute 0 direct 43 t9 20 t8 32 walk 289 s OK

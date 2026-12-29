@@ -1,0 +1,13 @@
+cosets 241200, batches 3769, doing 0..3769
+their turns match my model; 5922484 leftovers read
+leftover positions with symmetry 11271387; inverse also listed 18865; open classes after all 8 forms 126
+within 8 turns: 329521729 words, 316724310 positions
+self test ok (random 15-turn words)
+length at most 14: 1
+length at most 15: 60
+needs more than 15: 65
+25 s
+
+real	1m6.219s
+user	2m39.725s
+sys	0m2.029s
