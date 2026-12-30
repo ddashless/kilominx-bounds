@@ -1,5 +1,7 @@
 # At least 23 fifth turns
 
+A stronger bound of 24 is in [LOWER-24.md](LOWER-24.md). This page is the count behind the 23, which is also proved in Lean.
+
 The speedsolving wiki lists 22, from Tomas Rokicki's plain count ([thread](https://www.speedsolving.com/threads/kilominx-gods-number-bounds.67278/), post 17, May 2021).
 A move is a 72 degree turn of one face, so a 144 degree turn costs 2.
 

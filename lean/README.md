@@ -4,7 +4,7 @@ The Kilominx is the 2×2×2 Megaminx: 12 faces, 20 corner pieces.
 
 | Bound | Status in Lean |
 |---|---|
-| At least 23 fifth turns | **proved, with no count or search assumed**; trusts Lean's compiler as well as its kernel |
+| At least 23 fifth turns (the 24 in `fifth-turns/LOWER-24.md` is not in Lean) | **proved, with no count or search assumed**; trusts Lean's compiler as well as its kernel |
 | At most 26 face turns | conditional: how the two stages fit together is proved, **both searches are assumed** |
 
 # At least 23 fifth turns

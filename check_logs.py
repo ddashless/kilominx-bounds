@@ -80,3 +80,4 @@ import subprocess, sys
 print('fifth turns, separate recheck:'); print(subprocess.run([sys.executable, 'tally.py'], cwd='fifth-turns/upper-fifth/recheck', check=True, capture_output=True, text=True).stdout.rstrip())
 assert '26367506' in open('fifth-turns/upper-fifth/recheck/a2.log').read() and 'left 0 ' in open('fifth-turns/upper-fifth/recheck/a2.log').read().splitlines()[-1]
 print(subprocess.run([sys.executable, 'rep.py', 'last26.txt'], cwd='fifth-turns/upper-fifth/recheck', check=True, capture_output=True, text=True).stdout.rstrip())
+print('fifth turns, lower bound of 24:'); print(subprocess.run([sys.executable, 'cover24.py'], cwd='fifth-turns/lower-search', check=True, capture_output=True, text=True).stdout.rstrip())

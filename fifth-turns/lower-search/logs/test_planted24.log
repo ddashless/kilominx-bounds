@@ -1,0 +1,16 @@
+mitm5m:
+split 10+9 seed 5 plain a 68244 (survive 107) b 16226 n13 1 ncs 1 SOL 1
+split 9+10 seed 5 swapped a 127239 (survive 350) b 25693 n13 1 ncs 1 SOL 1
+split 10+9 seed 6 plain a 4686765 (survive 4787) b 11328 n13 2 ncs 2 SOL 2
+split 9+10 seed 6 swapped a 12194 (survive 439) b 386981 n13 2 ncs 2 SOL 2
+split 10+9 seed 7 plain a 605171 (survive 4028) b 67114 n13 1 ncs 1 SOL 1
+split 9+10 seed 7 swapped a 351568 (survive 1684) b 49403 n13 1 ncs 1 SOL 1
+split 10+9 seed 8 plain a 594163 (survive 4122) b 74641 n13 4 ncs 1 SOL 1
+split 9+10 seed 8 swapped a 997345 (survive 3205) b 30626 n13 25 ncs 3 SOL 1
+mitm5s, not swapped:
+split 10+9 seed 5 a 68244 (survive 107) b 16226 n13 1 ncs 1 SOL 1
+split 10+9 seed 6 a 4686765 (survive 4787) b 11328 n13 2 ncs 2 SOL 2
+split 10+9 seed 7 a 605171 (survive 4028) b 67114 n13 1 ncs 1 SOL 1
+split 10+9 seed 8 a 594163 (survive 4122) b 74641 n13 4 ncs 1 SOL 1
+split 10+9 seed 9 a 10783262 (survive 98027) b 182906 n13 29803 ncs 11859 SOL 8900
+split 10+9 seed 10 a 392460 (survive 72) b 1545 n13 4 ncs 4 SOL 4

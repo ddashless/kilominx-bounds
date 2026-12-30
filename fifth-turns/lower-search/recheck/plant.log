@@ -1,0 +1,18 @@
+classes 7534944, up to symmetry 0, weights add to 0
+outer 1280160 90144 t=0
+solved side loaded t=32
+plant 0 cost 23 split 12: found 1, solutions in class 1, rows 10053112 56510766, 1.05 s
+plant 1 cost 23 split 12: found 1, solutions in class 7396, rows 139061192 175578748, 38.12 s
+plant 2 cost 23 split 12: found 1, solutions in class 106, rows 13411642 273282992, 8.43 s
+plant 3 cost 23 split 12: found 1, solutions in class 1, rows 18214385 28515080, 1.04 s
+plant 4 cost 23 split 12: found 1, solutions in class 19, rows 9312820 61623366, 1.58 s
+PLANTED 5 of 5 found
+classes 7534944, up to symmetry 0, weights add to 0
+outer 1280160 90144 t=0
+solved side loaded t=33
+plant 0 cost 17 split 6: found 1, solutions in class 17980, rows 20787684 198222563, 14.85 s
+plant 0 cost 17 split 7: found 1, solutions in class 4491, rows 8105943 320657594, 15.12 s
+plant 0 cost 17 split 8: found 1, solutions in class 3115, rows 20606839 150852173, 9.18 s
+plant 0 cost 17 split 9: found 1, solutions in class 3496, rows 54384039 195634510, 21.93 s
+plant 0 cost 17 split 10: found 1, solutions in class 1611, rows 91959503 171499725, 29.93 s
+plant 0 cost 17 split 11: found 1, solutions in class 980, rows 253965845 308505262, 110.79 s
