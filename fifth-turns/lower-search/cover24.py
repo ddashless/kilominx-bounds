@@ -1,4 +1,5 @@
-# Coverage from the logs of both searches. It does not repeat a search. First search: coverage check for the fifth-turn 24: every class at every total 0..23 has a finished run with 0 solutions
+# Coverage from the logs of both searches. It does not repeat a search. First search: every class has a finished run with 0 solutions.
+# This does not see the gap of the first search in its 100 slow classes (see ../LOWER-24.md); the complete search is the second one.
 import glob,os,re; os.chdir(os.path.dirname(os.path.abspath(__file__))+"/logs")
 def chunks(f):
     d={}
@@ -18,7 +19,7 @@ assert chunks('A23q_201h.out.chunks')=={0:1}
 for f in ('00_05','06_10','11_15'):
     s=chunks(f'A23s_{f}.out.chunks'); assert set(s)==set(range(0,N,64)),f
 for f in glob.glob('A23*.out'): assert 'SOLUTION' not in open(f).read(),f
-print('all',N,'classes covered for totals 0 to 23;',len(lst)+1,'slow classes run separately; 0 solutions')
+print('first search: all',N,'classes have a finished run;',len(lst)+1,'slow classes run separately, with a gap (see LOWER-24.md); 0 solutions')
 import gzip
 os.chdir('../recheck'); u=[l.split() for l in gzip.open('main.out.gz','rt')]
 assert sorted(int(x[1]) for x in u)==list(range(11790)) and all(x[-1]=='OK' for x in u)

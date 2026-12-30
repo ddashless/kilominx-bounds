@@ -3,7 +3,9 @@
 The speedsolving wiki lists 22, from Tomas Rokicki ([thread](https://www.speedsolving.com/threads/kilominx-gods-number-bounds.67278/), post 17). The count in [LOWER.md](LOWER.md) gives 23.
 A move is a 72 degree turn of one face, so a 144 degree turn costs 2.
 
-**Evidence: two complete searches by two separately written programs.** Both were written with an AI system, and nobody outside has reviewed them. The 24 is not in Lean; the 23 is.
+**Evidence: one complete search**, the [second search](#second-search) below. The first search, by a separately written program, also found no solution but has a gap, described [here](#gap-in-the-first-search). Both programs were written with an AI system, and nobody outside has reviewed them. The 24 is not in Lean; the 23 is.
+
+Corrected on 30 December 2026: an earlier version of this page called both searches complete. The bound did not change.
 
 ## Result
 
@@ -28,6 +30,12 @@ Every run reports 0 solutions.
 - `mitm5s.cpp` made most of the runs. `mitm5m.cpp`, used for the slow classes, accepts a list of classes and estimates their size exactly instead of by sampling. The matching code is the same.
 - **Tests:** positions made from known sequences of cost 19, each searched only in the class of its known midpoint. `mitm5m` solved all eight (four with the sides swapped), and `mitm5s` solved all six, run after the search (`test_planted24.log`).
 
+### Gap in the first search
+
+The main run takes the middle state at cost 12 from solved. The slow classes were run with another middle state: 99 of them at cost 11 from the position, and class 684068 at cost 10 from solved. The first is the same state only for a total cost of 23, and the second never is. So a solution whose middle state (in the sense of the main run) lies in a slow class could have been missed: at cost 16 to 22 for the 99 classes, and at cost 16 to 23 for class 684068.
+
+The bound does not depend on this. The second search treats every group in the same way, at every cost.
+
 ## Second search
 
 It is in `lower-search/recheck/`, has its own puzzle model and its own code, and found no solution either. Nothing was sampled.
@@ -42,7 +50,7 @@ It is in `lower-search/recheck/`, has its own puzzle model and its own code, and
 
 ## Checking and running it
 
-`python3 cover24.py`, in `lower-search/`, checks from the logs that both searches cover everything. It does not repeat them.
+`python3 cover24.py`, in `lower-search/`, checks from the logs that the second search covers everything, and that the first one names every class. It does not see the gap in the first search, and it repeats neither.
 
 First search, after `python3 geo.py && python3 geo2.py` in `face-turns/lower-face/` (needs numpy). Copy `geo.txt`, `geo2.txt` and `gA.txt` from there into `lower-search/`:
 

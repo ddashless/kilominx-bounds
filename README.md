@@ -30,8 +30,8 @@ What each step rests on is stated below and in the proof files.
 | Upper, stage B at most 16 | Two complete searches by different programs, but **both use the same geometry file** (`face-turns/upper/geo.h`). That file's turns were checked against two separate models |
 | Upper, fully separate second run of stage B | Done. A third program with its own puzzle model covered all 42,426,848,217,600 positions and found the same maximum of 16 and the same 65 classes |
 | Upper in fifth turns (34) | Both stages searched in full by two separately written sets of programs. Both use cosets of a three-face subgroup. See [fifth-turns/UPPER.md](fifth-turns/UPPER.md) for what the second one knew about the first |
-| Lower in face turns (19) | Two complete searches by separately written programs. They share only the description of the position |
-| Lower in fifth turns (24) | Two complete searches by separately written programs, nothing sampled. They share only the description of the position |
+| Lower in face turns (19) | One complete search (`lower-face/recheck/`). An earlier, separately written search also found no solution, but it missed some cases in 3 of its 754,512 classes. They share only the description of the position |
+| Lower in fifth turns (24) | One complete search (`lower-search/recheck/`), nothing sampled. An earlier, separately written search also found no solution, but it missed some cases in 100 of its 754,512 classes. They share only the description of the position |
 | Lower in fifth turns (23, by counting) | Two programs with different methods agree on the total and, modulo a prime, on the complete list of class counts |
 | Lower, fifth turns (23), in Lean 4 | **Proved in Lean with no count or search assumed.** The count runs as compiled code through `native_decide`, so the proof also trusts Lean's compiler. It gives the same number as `fifth-turns/lower/count_a.cpp`, 2520312076132642840 |
 | Upper, face turns (26, not 25), in Lean 4 | **Conditional.** Lean checks that the two stages add up to 26 for any of the 30 face pairs. Both searches are assumed. The step to 25 is not in Lean |

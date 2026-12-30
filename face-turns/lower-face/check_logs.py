@@ -1,4 +1,5 @@
-# Checks that the saved logs cover every class once with no solution. It does not repeat the search.
+# Checks that the saved logs of the first search name every class once with no solution. It does not repeat the search.
+# It does not see the gap in three classes that ../LOWER.md describes; the complete search is the one in recheck/.
 import collections
 N, CH = 754512, 64
 T = (N + CH - 1) // CH
@@ -19,3 +20,4 @@ for ch, (n, k) in gap.items():
 print('13 to 18 turns:', len(main), 'chunks +', len(gap), 'chunks in parts =', T, ', 0 solutions')
 for n, s in (('A18s_04341', '8 to 12'), ('A18s_02131', '4 to 7'), ('A18s_00030', '0 to 3')):
     assert covered(n) == set(range(T)); print(s, 'turns:', T, 'chunks, 0 solutions')
+print('first search only; it has a gap in 3 classes, see ../LOWER.md. The complete search is in recheck/')

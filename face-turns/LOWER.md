@@ -2,7 +2,9 @@
 
 The speedsolving wiki lists 18, from a count by xyzzy, confirmed by Herbert Kociemba ([thread](https://www.speedsolving.com/threads/kilominx-gods-number-bounds.67278/), posts 12 and 13). A move is any turn of one face.
 
-**Evidence: two complete searches by two separately written programs.** Both were written with an AI system, and nobody outside has reviewed them.
+**Evidence: one complete search**, the [second search](#second-search) below. The first search, by a separately written program, also found no solution but has a gap, described [here](#gap-in-the-first-search). Both programs were written with an AI system, and nobody outside has reviewed them.
+
+Corrected on 30 December 2026: an earlier version of this page called both searches complete. The bound did not change.
 
 ## Result
 
@@ -12,7 +14,7 @@ The file gives, for each of the 20 corners, which of the 60 corner states (place
 The position can be reached: the arrangement is even and the twists sum to zero (`legal.py`).
 It is unchanged by a group of 10 symmetries of the whole puzzle that keep one face in place.
 
-## Search
+## First search
 
 1. A solution of d turns is split at a middle state: up to 9 turns from the position, and the rest from solved.
 2. Middle states are sorted by the five corners of one face, 7,534,944 classes. The 10 symmetries leave 754,512 to search.
@@ -20,17 +22,23 @@ It is unchanged by a group of 10 symmetries of the whole puzzle that keep one fa
 
 | Turns | Classes searched | Solutions | Logs in `lower-face/logs/` |
 |---|---|---|---|
-| 13 to 18 | all 754,512 | 0 | `A18.*`, `A18x*` |
+| 13 to 18 | all 754,512, but 3 of them in full only for 18 turns | 0 | `A18.*`, `A18x*` |
 | 8 to 12 | all 754,512 | 0 | `A18s_04341.*` |
 | 4 to 7 | all 754,512 | 0 | `A18s_02131.*` |
 | 0 to 3 | all 754,512 | 0 | `A18s_00030.*` |
 
-`python3 check_logs.py`, run inside `lower-face/`, checks that the logs cover every class once with no solution. It does not repeat the search.
+`python3 check_logs.py`, run inside `lower-face/`, checks that the logs of the first search name every class once with no solution. It does not see the gap described below. It does not repeat the search.
 
 **The three largest classes.** Chunks 3499, 7055 and 9733 of the main run each hold one class that is thousands of times larger than usual.
 Each was run by itself with the two sides swapped, and the largest was split into four parts. The other classes of those chunks were run as usual.
 The logs of these runs do not name the class. They are the classes 3938656, 9986672 and 2858687, at places 223996, 451551 and 622940 in the program's order.
 All six runs were repeated with the same program and these class numbers. Every count was identical to the first run, with 0 solutions (`logs/rerun_*.log`).
+
+## Gap in the first search
+
+The main run takes the middle state 9 turns from solved. The three largest classes were run with the two sides swapped, so there the middle state is 9 turns from the position. For a solution of 18 turns that is the same state. For 13 to 17 turns it is not. So a solution of 13 to 17 turns whose middle state (in the sense of the main run) lies in one of these three classes could have been missed.
+
+The bound does not depend on this. The second search treats every class in the same way, at every length.
 
 ## How the main run was made
 
